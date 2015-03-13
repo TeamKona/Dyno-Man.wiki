@@ -41,6 +41,6 @@ System Weakness:
 2. Single player will not be prioritized.
 3. Gameplay targets specific audiences
 
-Planned Test Framework for Release 2
+**Planned Test Framework for Release 2**
 
-We plan on using J-unit in the future for acceptance tests
+We plan on using J-unit in the future for acceptance testing
